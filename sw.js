@@ -1,4 +1,4 @@
-const CACHE = 'aetheria-tagger-v20';
+const CACHE = 'aetheria-tagger-v21';
 const SHELL = [
   './',
   './index.html',
